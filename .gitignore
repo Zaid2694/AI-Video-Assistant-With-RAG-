@@ -1,0 +1,12 @@
+# Environment & secrets
+.env
+
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated / local data
+downloads/
+vector_db/
+*.wav
